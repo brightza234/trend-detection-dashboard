@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T08:29:33.515128+00:00",
+  "generated_at": "2026-11-30T09:38:59.938598+00:00",
   "keywords": {
     "iPhone 17": {
       "status": "Rising",
-      "latest_value": 90.0,
-      "rolling_mean": 59.57,
-      "rolling_std": 17.39,
-      "z_score": 1.75,
-      "slope_7d": 3.21,
-      "data_points": 74
+      "latest_value": 63.0,
+      "rolling_mean": 61.57,
+      "rolling_std": 16.0,
+      "z_score": 0.09,
+      "slope_7d": 1.43,
+      "data_points": 75
     },
     "Samsung Galaxy S25": {
       "status": "Stable",
@@ -17,7 +17,7 @@
       "rolling_std": 0.77,
       "z_score": -0.28,
       "slope_7d": 0.0,
-      "data_points": 74
+      "data_points": 75
     },
     "Xiaomi 15": {
       "status": "Stable",
@@ -26,7 +26,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 74
+      "data_points": 75
     },
     "ASUS ROG Phone": {
       "status": "Stable",
@@ -35,16 +35,16 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 74
+      "data_points": 75
     },
     "REDMAGIC": {
-      "status": "Rising",
+      "status": "Stable",
       "latest_value": 0.0,
-      "rolling_mean": 0.93,
-      "rolling_std": 2.34,
-      "z_score": -0.4,
-      "slope_7d": 0.57,
-      "data_points": 74
+      "rolling_mean": 0.57,
+      "rolling_std": 2.06,
+      "z_score": -0.28,
+      "slope_7d": 0.29,
+      "data_points": 75
     },
     "OPPO Find X8": {
       "status": "Stable",
@@ -53,7 +53,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 77
+      "data_points": 78
     },
     "Vivo X200": {
       "status": "Stable",
@@ -62,7 +62,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 77
+      "data_points": 78
     },
     "Realme GT": {
       "status": "Stable",
@@ -71,7 +71,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 77
+      "data_points": 78
     },
     "มือถือพับได้": {
       "status": "Rising",
@@ -79,26 +79,26 @@
       "rolling_mean": 4.07,
       "rolling_std": 14.68,
       "z_score": -0.28,
-      "slope_7d": 4.07,
-      "data_points": 77
+      "slope_7d": 2.04,
+      "data_points": 78
     },
     "หูฟังไร้สาย": {
-      "status": "Declining",
-      "latest_value": 0.0,
-      "rolling_mean": 10.14,
-      "rolling_std": 20.88,
-      "z_score": -0.49,
-      "slope_7d": -2.57,
-      "data_points": 77
+      "status": "Rising",
+      "latest_value": 35.0,
+      "rolling_mean": 8.29,
+      "rolling_std": 17.09,
+      "z_score": 1.56,
+      "slope_7d": 3.75,
+      "data_points": 78
     },
     "พาวเวอร์แบงค์": {
-      "status": "Rising",
-      "latest_value": 56.0,
-      "rolling_mean": 44.21,
-      "rolling_std": 17.9,
-      "z_score": 0.66,
-      "slope_7d": 2.89,
-      "data_points": 75
+      "status": "Declining",
+      "latest_value": 41.0,
+      "rolling_mean": 44.5,
+      "rolling_std": 17.82,
+      "z_score": -0.2,
+      "slope_7d": -1.18,
+      "data_points": 76
     },
     "โน้ตบุ๊ก AI": {
       "status": "Stable",
@@ -107,25 +107,25 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 75
+      "data_points": 76
     },
     "การ์ดจอ RTX": {
-      "status": "Declining",
+      "status": "Stable",
       "latest_value": 0.0,
       "rolling_mean": 0.86,
       "rolling_std": 3.09,
       "z_score": -0.28,
-      "slope_7d": -1.29,
-      "data_points": 75
+      "slope_7d": 0.0,
+      "data_points": 76
     },
     "MacBook Air": {
       "status": "Rising",
-      "latest_value": 62.0,
-      "rolling_mean": 35.57,
-      "rolling_std": 21.48,
-      "z_score": 1.23,
-      "slope_7d": 3.89,
-      "data_points": 75
+      "latest_value": 56.0,
+      "rolling_mean": 37.36,
+      "rolling_std": 22.06,
+      "z_score": 0.85,
+      "slope_7d": 2.82,
+      "data_points": 76
     },
     "นาฬิกาอัจฉริยะ": {
       "status": "Stable",
@@ -134,7 +134,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 75
+      "data_points": 76
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:33:47.957167+00:00",
+  "generated_at": "2026-12-04T01:53:20.312595+00:00",
   "keywords": {
     "iPhone 17": {
       "status": "Declining",
@@ -53,7 +53,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 79
+      "data_points": 80
     },
     "Vivo X200": {
       "status": "Stable",
@@ -62,7 +62,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 79
+      "data_points": 80
     },
     "Realme GT": {
       "status": "Stable",
@@ -71,16 +71,16 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 79
+      "data_points": 80
     },
     "มือถือพับได้": {
-      "status": "Stable",
+      "status": "Declining",
       "latest_value": 0.0,
       "rolling_mean": 4.07,
       "rolling_std": 14.68,
       "z_score": -0.28,
-      "slope_7d": -0.0,
-      "data_points": 79
+      "slope_7d": -2.04,
+      "data_points": 80
     },
     "หูฟังไร้สาย": {
       "status": "Rising",
@@ -88,8 +88,8 @@
       "rolling_mean": 8.29,
       "rolling_std": 17.09,
       "z_score": -0.48,
-      "slope_7d": 2.5,
-      "data_points": 79
+      "slope_7d": 1.25,
+      "data_points": 80
     },
     "พาวเวอร์แบงค์": {
       "status": "Declining",

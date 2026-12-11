@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:11:51.952030+00:00",
+  "generated_at": "2026-12-11T16:13:47.838064+00:00",
   "keywords": {
     "iPhone 17": {
       "status": "Rising",
@@ -53,7 +53,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 83
+      "data_points": 84
     },
     "Vivo X200": {
       "status": "Stable",
@@ -62,7 +62,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 83
+      "data_points": 84
     },
     "Realme GT": {
       "status": "Stable",
@@ -71,7 +71,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 83
+      "data_points": 84
     },
     "มือถือพับได้": {
       "status": "Stable",
@@ -80,25 +80,25 @@
       "rolling_std": 14.68,
       "z_score": -0.28,
       "slope_7d": 0.0,
-      "data_points": 83
+      "data_points": 84
     },
     "หูฟังไร้สาย": {
-      "status": "Rising",
-      "latest_value": 50.0,
-      "rolling_mean": 11.86,
-      "rolling_std": 19.97,
-      "z_score": 1.91,
-      "slope_7d": 2.86,
-      "data_points": 83
+      "status": "Stable",
+      "latest_value": 0.0,
+      "rolling_mean": 7.79,
+      "rolling_std": 15.7,
+      "z_score": -0.5,
+      "slope_7d": -0.18,
+      "data_points": 84
     },
     "พาวเวอร์แบงค์": {
       "status": "Rising",
-      "latest_value": 78.0,
-      "rolling_mean": 49.43,
-      "rolling_std": 19.16,
-      "z_score": 1.49,
-      "slope_7d": 5.07,
-      "data_points": 81
+      "latest_value": 0.0,
+      "rolling_mean": 46.79,
+      "rolling_std": 22.88,
+      "z_score": -2.04,
+      "slope_7d": 1.29,
+      "data_points": 82
     },
     "โน้ตบุ๊ก AI": {
       "status": "Stable",
@@ -107,7 +107,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 81
+      "data_points": 82
     },
     "การ์ดจอ RTX": {
       "status": "Stable",
@@ -116,16 +116,16 @@
       "rolling_std": 3.09,
       "z_score": -0.28,
       "slope_7d": 0.0,
-      "data_points": 81
+      "data_points": 82
     },
     "MacBook Air": {
       "status": "Declining",
-      "latest_value": 43.0,
-      "rolling_mean": 43.64,
-      "rolling_std": 16.71,
-      "z_score": -0.04,
-      "slope_7d": -0.71,
-      "data_points": 81
+      "latest_value": 0.0,
+      "rolling_mean": 40.57,
+      "rolling_std": 20.14,
+      "z_score": -2.01,
+      "slope_7d": -2.14,
+      "data_points": 82
     },
     "นาฬิกาอัจฉริยะ": {
       "status": "Stable",
@@ -134,7 +134,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 81
+      "data_points": 82
     }
   }
 }

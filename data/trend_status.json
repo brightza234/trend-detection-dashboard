@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T06:58:49.604181+00:00",
+  "generated_at": "2026-12-24T07:12:46.553943+00:00",
   "keywords": {
     "iPhone 17": {
       "status": "Rising",
-      "latest_value": 65.0,
-      "rolling_mean": 63.07,
-      "rolling_std": 17.2,
-      "z_score": 0.11,
-      "slope_7d": 4.18,
-      "data_points": 93
+      "latest_value": 82.0,
+      "rolling_mean": 64.21,
+      "rolling_std": 17.88,
+      "z_score": 0.99,
+      "slope_7d": 2.39,
+      "data_points": 94
     },
     "Samsung Galaxy S25": {
       "status": "Stable",
@@ -17,7 +17,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 93
+      "data_points": 94
     },
     "Xiaomi 15": {
       "status": "Stable",
@@ -25,8 +25,8 @@
       "rolling_mean": 0.29,
       "rolling_std": 1.03,
       "z_score": -0.28,
-      "slope_7d": -0.43,
-      "data_points": 93
+      "slope_7d": 0.0,
+      "data_points": 94
     },
     "ASUS ROG Phone": {
       "status": "Stable",
@@ -35,16 +35,16 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 93
+      "data_points": 94
     },
     "REDMAGIC": {
-      "status": "Spike",
-      "latest_value": 10.0,
-      "rolling_mean": 1.64,
-      "rolling_std": 4.06,
-      "z_score": 2.06,
-      "slope_7d": 1.07,
-      "data_points": 93
+      "status": "Rising",
+      "latest_value": 0.0,
+      "rolling_mean": 0.71,
+      "rolling_std": 2.58,
+      "z_score": -0.28,
+      "slope_7d": 0.71,
+      "data_points": 94
     },
     "OPPO Find X8": {
       "status": "Stable",
@@ -53,7 +53,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 96
+      "data_points": 97
     },
     "Vivo X200": {
       "status": "Stable",
@@ -62,7 +62,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 96
+      "data_points": 97
     },
     "Realme GT": {
       "status": "Stable",
@@ -71,7 +71,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 96
+      "data_points": 97
     },
     "มือถือพับได้": {
       "status": "Stable",
@@ -80,25 +80,25 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 96
+      "data_points": 97
     },
     "หูฟังไร้สาย": {
       "status": "Rising",
-      "latest_value": 36.0,
-      "rolling_mean": 11.93,
-      "rolling_std": 19.21,
-      "z_score": 1.25,
-      "slope_7d": 1.89,
-      "data_points": 96
+      "latest_value": 0.0,
+      "rolling_mean": 8.36,
+      "rolling_std": 16.22,
+      "z_score": -0.52,
+      "slope_7d": 2.57,
+      "data_points": 97
     },
     "พาวเวอร์แบงค์": {
       "status": "Declining",
-      "latest_value": 17.0,
-      "rolling_mean": 43.21,
-      "rolling_std": 27.3,
-      "z_score": -0.96,
-      "slope_7d": -2.61,
-      "data_points": 94
+      "latest_value": 0.0,
+      "rolling_mean": 37.64,
+      "rolling_std": 27.59,
+      "z_score": -1.36,
+      "slope_7d": -8.93,
+      "data_points": 95
     },
     "โน้ตบุ๊ก AI": {
       "status": "Stable",
@@ -107,7 +107,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 94
+      "data_points": 95
     },
     "การ์ดจอ RTX": {
       "status": "Stable",
@@ -116,16 +116,16 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 94
+      "data_points": 95
     },
     "MacBook Air": {
       "status": "Declining",
-      "latest_value": 18.0,
-      "rolling_mean": 25.14,
-      "rolling_std": 20.59,
-      "z_score": -0.35,
-      "slope_7d": -6.57,
-      "data_points": 94
+      "latest_value": 72.0,
+      "rolling_mean": 27.21,
+      "rolling_std": 23.53,
+      "z_score": 1.9,
+      "slope_7d": -1.43,
+      "data_points": 95
     },
     "นาฬิกาอัจฉริยะ": {
       "status": "Stable",
@@ -134,7 +134,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 94
+      "data_points": 95
     }
   }
 }

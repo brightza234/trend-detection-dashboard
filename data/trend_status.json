@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T07:54:26.545515+00:00",
+  "generated_at": "2026-12-29T07:59:10.881838+00:00",
   "keywords": {
     "iPhone 17": {
       "status": "Rising",
-      "latest_value": 72.0,
-      "rolling_mean": 70.64,
-      "rolling_std": 19.29,
-      "z_score": 0.07,
-      "slope_7d": 2.68,
-      "data_points": 98
+      "latest_value": 74.0,
+      "rolling_mean": 68.79,
+      "rolling_std": 17.54,
+      "z_score": 0.3,
+      "slope_7d": 1.0,
+      "data_points": 99
     },
     "Samsung Galaxy S25": {
       "status": "Stable",
@@ -17,7 +17,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 98
+      "data_points": 99
     },
     "Xiaomi 15": {
       "status": "Stable",
@@ -26,7 +26,7 @@
       "rolling_std": 1.03,
       "z_score": -0.28,
       "slope_7d": 0.0,
-      "data_points": 98
+      "data_points": 99
     },
     "ASUS ROG Phone": {
       "status": "Stable",
@@ -35,7 +35,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 98
+      "data_points": 99
     },
     "REDMAGIC": {
       "status": "Declining",
@@ -43,8 +43,8 @@
       "rolling_mean": 0.71,
       "rolling_std": 2.58,
       "z_score": -0.28,
-      "slope_7d": -0.71,
-      "data_points": 98
+      "slope_7d": -1.07,
+      "data_points": 99
     },
     "OPPO Find X8": {
       "status": "Stable",
@@ -53,7 +53,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 101
+      "data_points": 102
     },
     "Vivo X200": {
       "status": "Stable",
@@ -62,7 +62,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 101
+      "data_points": 102
     },
     "Realme GT": {
       "status": "Stable",
@@ -71,7 +71,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 101
+      "data_points": 102
     },
     "มือถือพับได้": {
       "status": "Stable",
@@ -80,25 +80,25 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 101
+      "data_points": 102
     },
     "หูฟังไร้สาย": {
-      "status": "Spike",
-      "latest_value": 54.0,
-      "rolling_mean": 12.21,
-      "rolling_std": 19.8,
-      "z_score": 2.11,
-      "slope_7d": 3.21,
-      "data_points": 101
+      "status": "Rising",
+      "latest_value": 33.0,
+      "rolling_mean": 14.57,
+      "rolling_std": 20.17,
+      "z_score": 0.91,
+      "slope_7d": 3.54,
+      "data_points": 102
     },
     "พาวเวอร์แบงค์": {
-      "status": "Declining",
-      "latest_value": 48.0,
-      "rolling_mean": 33.07,
-      "rolling_std": 24.45,
-      "z_score": 0.61,
-      "slope_7d": -1.0,
-      "data_points": 99
+      "status": "Rising",
+      "latest_value": 38.0,
+      "rolling_mean": 35.79,
+      "rolling_std": 22.67,
+      "z_score": 0.1,
+      "slope_7d": 5.25,
+      "data_points": 100
     },
     "โน้ตบุ๊ก AI": {
       "status": "Stable",
@@ -107,7 +107,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 99
+      "data_points": 100
     },
     "การ์ดจอ RTX": {
       "status": "Stable",
@@ -116,16 +116,16 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 99
+      "data_points": 100
     },
     "MacBook Air": {
-      "status": "Rising",
-      "latest_value": 48.0,
-      "rolling_mean": 30.14,
-      "rolling_std": 22.57,
-      "z_score": 0.79,
-      "slope_7d": 3.86,
-      "data_points": 99
+      "status": "Stable",
+      "latest_value": 37.0,
+      "rolling_mean": 32.79,
+      "rolling_std": 21.0,
+      "z_score": 0.2,
+      "slope_7d": 0.39,
+      "data_points": 100
     },
     "นาฬิกาอัจฉริยะ": {
       "status": "Stable",
@@ -134,7 +134,7 @@
       "rolling_std": 0.0,
       "z_score": null,
       "slope_7d": 0.0,
-      "data_points": 99
+      "data_points": 100
     }
   }
 }

@@ -562,6 +562,11 @@
         "date": "2027-01-01",
         "trends_score": 82,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 74,
+        "news_count": 0
       }
     ],
     "Samsung Galaxy S25": [
@@ -1124,6 +1129,11 @@
       },
       {
         "date": "2027-01-01",
+        "trends_score": 0,
+        "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
         "trends_score": 0,
         "news_count": 0
       }
@@ -1690,6 +1700,11 @@
         "date": "2027-01-01",
         "trends_score": 0,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 0,
+        "news_count": 0
       }
     ],
     "ASUS ROG Phone": [
@@ -2254,6 +2269,11 @@
         "date": "2027-01-01",
         "trends_score": 0,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 0,
+        "news_count": 0
       }
     ],
     "REDMAGIC": [
@@ -2816,6 +2836,11 @@
       },
       {
         "date": "2027-01-01",
+        "trends_score": 0,
+        "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
         "trends_score": 0,
         "news_count": 0
       }
@@ -3385,6 +3410,11 @@
         "date": "2027-01-01",
         "trends_score": 0,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 0,
+        "news_count": 0
       }
     ],
     "Vivo X200": [
@@ -3950,6 +3980,11 @@
       },
       {
         "date": "2027-01-01",
+        "trends_score": 0,
+        "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
         "trends_score": 0,
         "news_count": 0
       }
@@ -4519,6 +4554,11 @@
         "date": "2027-01-01",
         "trends_score": 0,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 0,
+        "news_count": 0
       }
     ],
     "มือถือพับได้": [
@@ -5084,6 +5124,11 @@
       },
       {
         "date": "2027-01-01",
+        "trends_score": 0,
+        "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
         "trends_score": 0,
         "news_count": 0
       }
@@ -5653,6 +5698,11 @@
         "date": "2027-01-01",
         "trends_score": 81,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 52,
+        "news_count": 0
       }
     ],
     "พาวเวอร์แบงค์": [
@@ -6218,6 +6268,11 @@
         "date": "2027-01-01",
         "trends_score": 32,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 35,
+        "news_count": 0
       }
     ],
     "โน้ตบุ๊ก AI": [
@@ -6781,6 +6836,11 @@
       },
       {
         "date": "2027-01-01",
+        "trends_score": 0,
+        "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
         "trends_score": 0,
         "news_count": 0
       }
@@ -7348,6 +7408,11 @@
         "date": "2027-01-01",
         "trends_score": 17,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 0,
+        "news_count": 0
       }
     ],
     "MacBook Air": [
@@ -7913,6 +7978,11 @@
         "date": "2027-01-01",
         "trends_score": 44,
         "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "trends_score": 26,
+        "news_count": 0
       }
     ],
     "นาฬิกาอัจฉริยะ": [
@@ -8476,6 +8546,11 @@
       },
       {
         "date": "2027-01-01",
+        "trends_score": 0,
+        "news_count": 0
+      },
+      {
+        "date": "2027-01-02",
         "trends_score": 0,
         "news_count": 0
       }
